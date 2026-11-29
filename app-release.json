@@ -1,30 +1,38 @@
 {
-  "versionName": "0.1.30-879-g490e8aca4b-unstable",
-  "versionCode": 12619,
+  "versionName": "0.1.30-887-g4885dd73c7-unstable",
+  "versionCode": 12627,
   "packageName": "com.bolo.key.unstable",
   "minSupportedVersionCode": 11777,
+  "enforcementMode": "soft",
   "rolloutPercentage": 100,
-  "sizeBytes": 70811029,
-  "sha256": "889dd3c51377d3c99b24496a9fab27921ba54870b31d7e8e94cb654ee364b663",
-  "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12619/bolo-keyboard-12619-arm64-v8a.apk",
-  "builtAt": "2026-11-28T16:14:10.469Z",
-  "changelogBn": "ক্লিপবোর্ড খালি থাকা অবস্থায় বদলাইলে যে rare crash হইতো, সেটা ঠিক করা হইছে।",
-  "changelogEn": "Fixed a rare crash when the clipboard changes while empty.",
+  "sizeBytes": 70811761,
+  "sha256": "beac08afb71996097fa1ee29d306b4298c16ea8c568504c94997f1c95af0de25",
+  "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12627/bolo-keyboard-12627-arm64-v8a.apk",
+  "builtAt": "2026-11-29T07:15:07.058Z",
+  "changelogBn": "যে পুরানো বিল্ড আর সাপোর্ট করা যাবে না, কীবোর্ডে এখন শুধু রিমাইন্ডারের বদলে পরিষ্কার আপডেট স্ক্রিন দেখাবে।",
+  "changelogEn": "Old builds that can no longer be supported now show a clear update screen in the keyboard, instead of only a reminder.",
   "abis": [
     {
       "abi": "arm64-v8a",
-      "sizeBytes": 70811029,
-      "sha256": "889dd3c51377d3c99b24496a9fab27921ba54870b31d7e8e94cb654ee364b663",
-      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12619/bolo-keyboard-12619-arm64-v8a.apk"
+      "sizeBytes": 70811761,
+      "sha256": "beac08afb71996097fa1ee29d306b4298c16ea8c568504c94997f1c95af0de25",
+      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12627/bolo-keyboard-12627-arm64-v8a.apk"
     },
     {
       "abi": "armeabi-v7a",
-      "sizeBytes": 65803369,
-      "sha256": "d050ebd4cc9eaf3649389ff569656752fa8665590212e022ace5d5592e6035f1",
-      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12619/bolo-keyboard-12619-armeabi-v7a.apk"
+      "sizeBytes": 65804101,
+      "sha256": "e58d98f20025b5069b3145dcceb3d128764ac59ac0f084c4a1c164d12dea801d",
+      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12627/bolo-keyboard-12627-armeabi-v7a.apk"
     }
   ],
   "releases": [
+    {
+      "versionCode": 12627,
+      "versionName": "0.1.30-887-g4885dd73c7-unstable",
+      "builtAt": "2026-11-29T07:15:07.058Z",
+      "changelogEn": "Old builds that can no longer be supported now show a clear update screen in the keyboard, instead of only a reminder.",
+      "changelogBn": "যে পুরানো বিল্ড আর সাপোর্ট করা যাবে না, কীবোর্ডে এখন শুধু রিমাইন্ডারের বদলে পরিষ্কার আপডেট স্ক্রিন দেখাবে।"
+    },
     {
       "versionCode": 12619,
       "versionName": "0.1.30-879-g490e8aca4b-unstable",
