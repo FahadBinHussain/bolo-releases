@@ -1,31 +1,38 @@
 {
-  "versionName": "0.1.30-893-g5d7360a9f7-unstable",
-  "versionCode": 12633,
+  "versionName": "0.1.30-900-g9f4b35da1d-unstable",
+  "versionCode": 12640,
   "packageName": "com.bolo.key.unstable",
   "minSupportedVersionCode": 11777,
   "enforcementMode": "soft",
   "rolloutPercentage": 100,
-  "sizeBytes": 70811765,
-  "sha256": "61d9450b188f91645229357a688dd946dd21588bc1680f49f13e21fd3186c5d3",
-  "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12633/bolo-keyboard-12633-arm64-v8a.apk",
-  "builtAt": "2026-11-29T10:45:51.874Z",
+  "sizeBytes": 70811761,
+  "sha256": "bd04ad9db443280f362c0481b4dda96a118036cf50999f48401622f6372ac729",
+  "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12640/bolo-keyboard-12640-arm64-v8a.apk",
+  "builtAt": "2026-11-29T16:57:34.898Z",
   "changelogBn": "স্থিতিশীলতা উন্নত করা হয়েছে ও বাগ ঠিক করা হয়েছে।",
   "changelogEn": "Stability improvements and bug fixes.",
   "abis": [
     {
       "abi": "arm64-v8a",
-      "sizeBytes": 70811765,
-      "sha256": "61d9450b188f91645229357a688dd946dd21588bc1680f49f13e21fd3186c5d3",
-      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12633/bolo-keyboard-12633-arm64-v8a.apk"
+      "sizeBytes": 70811761,
+      "sha256": "bd04ad9db443280f362c0481b4dda96a118036cf50999f48401622f6372ac729",
+      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12640/bolo-keyboard-12640-arm64-v8a.apk"
     },
     {
       "abi": "armeabi-v7a",
-      "sizeBytes": 65804105,
-      "sha256": "ee31336fdded7dc999d54dbfc355d33682aab7ea05b6eda7dbebf9f0d12b5fe9",
-      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12633/bolo-keyboard-12633-armeabi-v7a.apk"
+      "sizeBytes": 65804101,
+      "sha256": "8955eb2aede4cb26eb93804bdba18f92acd7877d0da951fbf75d72325b7f5a8b",
+      "downloadUrl": "https://github.com/FahadBinHussain/bolo-releases/releases/download/v12640/bolo-keyboard-12640-armeabi-v7a.apk"
     }
   ],
   "releases": [
+    {
+      "versionCode": 12640,
+      "versionName": "0.1.30-900-g9f4b35da1d-unstable",
+      "builtAt": "2026-11-29T16:57:34.898Z",
+      "changelogEn": "Stability improvements and bug fixes.",
+      "changelogBn": "স্থিতিশীলতা উন্নত করা হয়েছে ও বাগ ঠিক করা হয়েছে।"
+    },
     {
       "versionCode": 12633,
       "versionName": "0.1.30-893-g5d7360a9f7-unstable",
